@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>BMI Calculator</title>
+  <link rel="stylesheet" href="index.css">
+</head>
+<body>
+  <main class="card">
+    <h1>BMI Calculator</h1>
+    <p class="lead">Weight aur height se apka Body Mass Index (BMI) nikalain.</p>
+
+    <div class="grid">
+      <div>
+        <label for="weight">Weight (kg)</label>
+        <input id="weight" type="number" min="1" step="0.1" placeholder="e.g. 72.5">
+      </div>
+      <div>
+        <label for="height">Height (cm)</label>
+        <input id="height" type="number" min="30" step="0.1" placeholder="e.g. 175">
+      </div>
+    </div>
+
+    <div class="actions">
+      <button id="calcBtn">Calculate BMI</button>
+      <button id="resetBtn" class="secondary">Reset</button>
+
+      <div class="unit-box">
+        <label for="unit">Units</label>
+        <select id="unit">
+          <option value="metric">Metric (kg, cm)</option>
+          <option value="imperial">Imperial (lb, in)</option>
+        </select>
+      </div>
+    </div>
+
+    <div id="output" class="result" hidden>
+      <p class="bmi-value" id="bmiVal">--</p>
+      <p class="bmi-cat" id="bmiCat">-</p>
+      <div class="meter"><i id="meterFill"></i></div>
+      <footer>Normal BMI range: 18.5 - 24.9</footer>
+    </div>
+  </main>
+
+  <script src="index.js"></script>
+</body>
+</html>
